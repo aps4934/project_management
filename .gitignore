@@ -20,3 +20,7 @@ dist/
 Thumbs.db
 .vscode/
 .idea/
+
+# Script files
+demo_script.txt
+
