@@ -7,8 +7,8 @@ dist/
 **/dist/
 
 # Local databases
-backend/*.db
-backend/*.db-journal
+**/*.db
+**/*.db-journal
 
 # Environment variables
 .env
