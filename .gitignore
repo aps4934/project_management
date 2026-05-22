@@ -1,0 +1,22 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+
+# Local databases
+backend/*.db
+backend/*.db-journal
+
+# Environment variables
+.env
+**/.env
+.env*.local
+
+# Editor directories and system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
